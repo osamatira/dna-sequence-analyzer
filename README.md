@@ -1,6 +1,6 @@
 # DNA Sequence Analyzer
 
-I built this while studying Bioinformatics I on Coursera.
+I built this while studying Bioinformatics.
 
 It reads the E. coli genome and finds:
 
